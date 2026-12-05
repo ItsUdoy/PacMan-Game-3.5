@@ -8,7 +8,7 @@ on:
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
-# Auto-deploys web-version/dist to GitHub Pages
+# Auto-deploys web-version/dist to GitHub Pages (main branch)
 permissions:
   contents: read
   pages: write
