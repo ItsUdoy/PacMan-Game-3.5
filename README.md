@@ -27,10 +27,19 @@ Developed as an academic team project by **BUP CSE - 4**.
 
 ---
 
+## 🌐 Play Online (Web Version)
+
+<p align="center">
+  <a href="https://itsudoy.github.io/PacMan-Game-3.5/">
+    <strong>🕹️ Play Pac-Man Classic Arcade Edition in Browser</strong>
+  </a>
+</p>
+
 ---
 
 ## 📑 Table of Contents
 
+- [Play Online (Web Version)](#-play-online-web-version)
 - [Screenshots](#-screenshots)
 - [Key Features](#-key-features)
 - [Controls](#️-controls)
